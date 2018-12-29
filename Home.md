@@ -26,3 +26,5 @@ This wiki covers detailed information about Http Client and how to use it. The p
 12. [Push Notifications](https://github.com/ClaytonIndustries/WSANative/wiki/Push-Notifications)
 13. [Toast Notifications](https://github.com/ClaytonIndustries/WSANative/wiki/Toast-Notifications)
 14. [Personalisation](https://github.com/ClaytonIndustries/WSANative/wiki/Personalisation)
+15. [Picker](https://github.com/ClaytonIndustries/WSANative/wiki/Picker)
+16. [Popup Menu](https://github.com/ClaytonIndustries/WSANative/wiki/Popup-Menu)
