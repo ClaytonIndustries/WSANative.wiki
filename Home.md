@@ -22,3 +22,7 @@ This wiki covers detailed information about Http Client and how to use it. The p
 8. [Image](https://github.com/ClaytonIndustries/WSANative/wiki/Image)
 9. [Input](https://github.com/ClaytonIndustries/WSANative/wiki/Input)
 10. [Launchers](https://github.com/ClaytonIndustries/WSANative/wiki/Launchers)
+11. [Mapping](https://github.com/ClaytonIndustries/WSANative/wiki/Mapping)
+12. [Push Notifications](https://github.com/ClaytonIndustries/WSANative/wiki/Push-Notifications)
+13. [Toast Notifications](https://github.com/ClaytonIndustries/WSANative/wiki/Toast-Notifications)
+14. [Personalisation](https://github.com/ClaytonIndustries/WSANative/wiki/Personalisation)
