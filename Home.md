@@ -4,13 +4,6 @@ This wiki covers detailed information about Windows Store Native and how to use 
 
 <p>&#9733; us for easy access!</p>
 
-
-***
-
-
-<p>&#9814; .NET support</p>
-<p>&#9820; .IL2CPP support</p>
-
 ## Getting Started
 
 1. [Home](https://github.com/ClaytonIndustries/WSANative/wiki)
@@ -18,6 +11,9 @@ This wiki covers detailed information about Windows Store Native and how to use 
 3. [XAML vs D3D](https://github.com/ClaytonIndustries/WSANative/wiki/XAML-vs-D3D)
 
 ## Components
+
+<p>&#9814; .NET support</p>
+<p>&#9820; .IL2CPP support</p>
 
 1. [Banner Adverts](https://github.com/ClaytonIndustries/WSANative/wiki/Banner-Adverts) &#9814;&#9820;
 2. [Interstitial Adverts](https://github.com/ClaytonIndustries/WSANative/wiki/Interstitial-Adverts) &#9814;&#9820;
