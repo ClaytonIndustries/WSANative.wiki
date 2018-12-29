@@ -35,3 +35,5 @@ This wiki covers detailed information about Http Client and how to use it. The p
 21. [Store (New)](https://github.com/ClaytonIndustries/WSANative/wiki/Store-New)
 22. [Store (Old)](https://github.com/ClaytonIndustries/WSANative/wiki/Store-Old)
 23. [Tile](https://github.com/ClaytonIndustries/WSANative/wiki/Tile)
+24. [Twitter](https://github.com/ClaytonIndustries/WSANative/wiki/Twitter)
+25. [WebView](https://github.com/ClaytonIndustries/WSANative/wiki/WebView)
