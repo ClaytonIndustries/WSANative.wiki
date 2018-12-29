@@ -13,4 +13,4 @@ This wiki covers detailed information about Http Client and how to use it. The p
 ## Components
 
 1. [Banner Adverts](https://github.com/ClaytonIndustries/WSANative/wiki/Banner-Adverts)
-
+2. [Interstitial Adverts](https://github.com/ClaytonIndustries/WSANative/wiki/Interstitial-Adverts)
