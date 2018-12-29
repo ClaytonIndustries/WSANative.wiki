@@ -4,7 +4,7 @@ This wiki covers detailed information about Http Client and how to use it. The p
 
 <p>&#9733; us for easy access!</p>
 
-## Gettings Started
+## Getting Started
 
 1. [Home](https://github.com/ClaytonIndustries/WSANative/wiki)
 2. [Targeting Multiple Platforms](https://github.com/ClaytonIndustries/WSANative/wiki/Targeting-Multiple-Platforms)
