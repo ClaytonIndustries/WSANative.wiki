@@ -1,6 +1,6 @@
 ## About
 
-Show banner ads from AdDuplex and or Microsoft 
+Show banner ads from AdDuplex and or Microsoft. Additional setup is required once you have built the Universal Windows Platform solution from Unity - see here.
 
 ## Reference the library
 
@@ -58,3 +58,11 @@ WSANativeBannerAd.AdRefreshed
 ``` C#
 WSANativeBannerAd.ErrorOccurred
 ```
+
+## Setup
+
+Perform the following steps in the solution that is created by Unity when you build for the Universal Windows Platform
+
+1. Open the solution and add a reference to the ad sdks you wish to use
+* * AdDuplex SDK can be found [here](https://marketplace.visualstudio.com/items?itemName=AlanMendelevich.AdDuplexWindows10SDKXAML)
+* * Microsoft SDK can be found [here](https://marketplace.visualstudio.com/items?itemName=AdMediator.MicrosoftAdvertisingSDK#overview)
