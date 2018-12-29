@@ -32,3 +32,6 @@ This wiki covers detailed information about Http Client and how to use it. The p
 18. [Serialisation](https://github.com/ClaytonIndustries/WSANative/wiki/Serialisation)
 19. [Social](https://github.com/ClaytonIndustries/WSANative/wiki/Social)
 20. [Storage](https://github.com/ClaytonIndustries/WSANative/wiki/Storage)
+21. [Store (New)](https://github.com/ClaytonIndustries/WSANative/wiki/Store-New)
+22. [Store (Old)](https://github.com/ClaytonIndustries/WSANative/wiki/Store-Old)
+23. [Tile](https://github.com/ClaytonIndustries/WSANative/wiki/Tile)
