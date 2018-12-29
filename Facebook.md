@@ -141,3 +141,21 @@ WSANativeFacebook.ShowSendDialog("link", () =>
 
 ### Facebook
 
+1. Register as a developer [here](https://developers.facebook.com/)
+2. Create a new app
+3. From the app dashboard click the plus icon next to products from the left menu
+4.  Add facebook login
+5. Under Client OAuth Settings enable the following (Client OAuth Login, Embedded Browser OAuth Login and Use Strict Mode for Redirect URIs)
+6. Add http://www.facebook.com/connect/login_success.html to Valid OAuth Redirect URIs
+7. Under setting - basic note the App ID, you’ll need this in your code
+8. On the same page, scroll to the bottom and click add platform and then Windows
+9. Note the Windows Store SID (ignore the phone one), if your app is already published to the store you can enter the package SID here which is found under app identity on windows dev center (in the form of “s-x-xx-x-” etc). If your app is not published you need to generate one by building your unity project for Windows Store, adding the following code to MainPage.xaml.cs constructor, running the code and copying what is generated minus the “ms-app://”. Keep a note of the SID as you will need it later. NOTE: If you take the SID from windows dev center it will only work if your windows store solution has been associated with the store. In visual studio go to "Project" --> "Store" --> "Associate App with the Store..."
+``` C#
+string sid = Windows.Security.Authentication.Web.WebAuthenticationBroker.GetCurrentApplicationCallbackUri().ToString();
+```
+
+### App
+
+Add the internet client capability to your apps manifest file
+
+If you are targeting Windows 8.1 or wish to use any of the dialogs then you must add the following code to the end of the MainPage.xaml.cs constructor once you have built for Windows Store - CI.WSANative.Facebook.WSANativeFacebook.ConfigureDialogs(GetSwapChainPanel());
