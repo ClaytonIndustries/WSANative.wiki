@@ -1,3 +1,7 @@
+## About
+
+**Progress bars / rings are not supported in IL2CPP**
+
 ## Reference the library
 
 ``` C#
