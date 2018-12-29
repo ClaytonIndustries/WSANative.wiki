@@ -3,3 +3,10 @@
 This wiki covers detailed information about Http Client and how to use it. The plugin is compatible with most platforms except WebGL 
 
 <p>&#9733; us for easy access!</p>
+
+## Gettings Started
+
+1. [Home](https://github.com/ClaytonIndustries/WSANative/wiki)
+2. [Targeting Multiple Platforms](https://github.com/ClaytonIndustries/WSANative/wiki/Targeting-Multiple-Platforms)
+3. [XAML vs D3D](https://github.com/ClaytonIndustries/WSANative/wiki/XAML-vs-D3D)
+
