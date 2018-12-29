@@ -63,6 +63,8 @@ WSANativeBannerAd.ErrorOccurred
 
 Perform the following steps in the solution that is created by Unity when you build for the Universal Windows Platform
 
+### .NET
+
 1. Open the solution and add a reference to the ad sdks you wish to use
 * AdDuplex SDK can be found [here](https://marketplace.visualstudio.com/items?itemName=AlanMendelevich.AdDuplexWindows10SDKXAML)
 * Microsoft SDK can be found [here](https://marketplace.visualstudio.com/items?itemName=AdMediator.MicrosoftAdvertisingSDK#overview)
@@ -77,3 +79,22 @@ using CI.WSANative.Advertising;
 BannerAdManager.Initialise(GetSwapChainPanel());
 ```
 6. Open the apps manifest file and add the internet client capability
+
+### IL2CPP
+
+1. Open the solution and add a reference to the ad sdks you wish to use
+* AdDuplex SDK can be found [here](https://marketplace.visualstudio.com/items?itemName=AlanMendelevich.AdDuplexWindows10SDKXAML)
+* Microsoft SDK can be found [here](https://marketplace.visualstudio.com/items?itemName=AdMediator.MicrosoftAdvertisingSDK#overview)
+2. Download this file and add it to the same project we just edited the properties of. Make sure it is in the same folder as MainPage.xaml.cpp
+3. Open the file you just added to the project and you'll see some #defines at the top with the names of ad networks. Replace the 0 with a 1 next to the ones you plan to use
+4. Open MainPage.xaml.cpp and add the following includes
+``` C#
+#define GENERATED_PROJECT 1
+#include "WSAAdvertisingBridge.h"
+#include "BannerAdManager.h"
+```
+5. At the bottom of the MainPage.xaml.cpp constructor add the following line 
+``` C#
+BannerAdManager::Initialise(m_DXSwapChainPanel);
+```
+6. Open the apps manifest file and add the internet client capability 
