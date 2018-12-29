@@ -64,5 +64,5 @@ WSANativeBannerAd.ErrorOccurred
 Perform the following steps in the solution that is created by Unity when you build for the Universal Windows Platform
 
 1. Open the solution and add a reference to the ad sdks you wish to use
-* * AdDuplex SDK can be found [here](https://marketplace.visualstudio.com/items?itemName=AlanMendelevich.AdDuplexWindows10SDKXAML)
-* * Microsoft SDK can be found [here](https://marketplace.visualstudio.com/items?itemName=AdMediator.MicrosoftAdvertisingSDK#overview)
+* AdDuplex SDK can be found [here](https://marketplace.visualstudio.com/items?itemName=AlanMendelevich.AdDuplexWindows10SDKXAML)
+* Microsoft SDK can be found [here](https://marketplace.visualstudio.com/items?itemName=AdMediator.MicrosoftAdvertisingSDK#overview)
