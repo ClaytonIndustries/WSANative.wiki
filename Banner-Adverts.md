@@ -66,3 +66,14 @@ Perform the following steps in the solution that is created by Unity when you bu
 1. Open the solution and add a reference to the ad sdks you wish to use
 * AdDuplex SDK can be found [here](https://marketplace.visualstudio.com/items?itemName=AlanMendelevich.AdDuplexWindows10SDKXAML)
 * Microsoft SDK can be found [here](https://marketplace.visualstudio.com/items?itemName=AdMediator.MicrosoftAdvertisingSDK#overview)
+2. Download this file and add it to the project
+3. Open the file you just added to the project and you'll see some #defines at the top with the names of ad networks, uncomment the ones you want to use. If you are using AdDuplex also uncomment the correct using statement
+4. Open MainPage.xaml.cs and add the following using statement 
+``` C#
+using CI.WSANative.Advertising;
+```
+5. At the bottom of the MainPage.xaml.cs constructor add the following line
+``` C#
+BannerAdManager.Initialise(GetSwapChainPanel());
+```
+6. Open the apps manifest file and add the internet client capability
