@@ -20,4 +20,5 @@ WSANativeBannerAd.Initialise(WSABannerAdType.Microsoft, "AppId", "AdUnitId");
 ## Create a banner ad
 
 > WSANativeBannerAd.AdRefreshed is raised each time a new ad is shown
+
 > The width and height should be equal to or greater than the size of the ad - see the allowed sizes for Microsoft ads [here](https://docs.microsoft.com/en-gb/windows/uwp/monetize/supported-ad-sizes-for-banner-ads)
