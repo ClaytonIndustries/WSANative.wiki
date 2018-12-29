@@ -1,0 +1,1 @@
+If you are using features of WSANative that require additional setup in the built uwp project, you must build a XAML solution. Otherwise you can build either
