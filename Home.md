@@ -15,3 +15,7 @@ This wiki covers detailed information about Http Client and how to use it. The p
 1. [Banner Adverts](https://github.com/ClaytonIndustries/WSANative/wiki/Banner-Adverts)
 2. [Interstitial Adverts](https://github.com/ClaytonIndustries/WSANative/wiki/Interstitial-Adverts)
 3. [Device](https://github.com/ClaytonIndustries/WSANative/wiki/Device)
+4. [Dialog](https://github.com/ClaytonIndustries/WSANative/wiki/Dialog)
+5. [Dispatcher](https://github.com/ClaytonIndustries/WSANative/wiki/Dispatcher)
+6. [Engagement](https://github.com/ClaytonIndustries/WSANative/wiki/Engagement)
+7. [Facebook](https://github.com/ClaytonIndustries/WSANative/wiki/Facebook)
