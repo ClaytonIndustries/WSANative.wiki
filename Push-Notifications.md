@@ -1,6 +1,6 @@
 ## About
 
-Send push notifications from your server to your customers devices. You can send a tile, toast, badge or raw push notifications. The basic flow and additional setup is described in the setup section at the bottom of the page
+Send push notifications from your server to your customers devices. You can send a tile, toast, badge or raw push notifications. The basic step by step actions and additional setup is described in the setup section at the bottom of the page
 
 ## Reference the library
 
@@ -37,8 +37,6 @@ WSANativeNotification.SendPushNotificationUriToServer("https://www.yourserver.co
 ```
 
 ## Setup
-
-The basic flow is as follows
 
 ### Client
 
