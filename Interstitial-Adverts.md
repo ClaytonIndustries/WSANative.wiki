@@ -6,7 +6,7 @@ Show interstitial video ads from AdDuplex, Microsoft and or Vungle. Additional s
 
 ### AdDuplex
 
-* RequestAd only needs to be called once as calling ShowAd() will automatically fetch one - you can use RequestAd to preload the ads if you wish thoug
+* RequestAd only needs to be called once as calling ShowAd() will automatically fetch one - you can use RequestAd to preload the ads if you wish though
 * AdReady may not be fired for the first requested ad
 * The Cancelled event will never be raised
 
