@@ -30,7 +30,7 @@ WSANativeStore.EnableTestMode();
 
 > Only works when in test mode - any calls to this must be removed before certification
 
-> When in test mode products and info about your app are defined in an xml file called WindowsStoreProxy.xml which can be found at C:\Users\<username>\AppData\Local\Packages\<app package folder>\LocalState\Microsoft\Windows Store\ApiData\WindowsStoreProxy.xml (will only be created after the windows store solution has been run for the first time), alternatively you can copy one from [here](https://claytoninds.com/files/WindowsStoreProxy.xml)
+> When in test mode products and info about your app are defined in an xml file called WindowsStoreProxy.xml which can be found at C:\Users\<username>\AppData\Local\Packages\<app package folder>\LocalState\Microsoft\Windows Store\ApiData\WindowsStoreProxy.xml (will only be created after the windows store solution has been run for the first time)
 
 > You can copy the file to the Assets folder (this is the Assets folder in the solution that is created when you do a build from Unity) and call reload simulator to configure the simulated store
 
