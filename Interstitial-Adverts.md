@@ -79,7 +79,7 @@ Perform the following steps in the solution that is created by Unity when you bu
 * AdDuplex SDK can be found [here](https://marketplace.visualstudio.com/items?itemName=AlanMendelevich.AdDuplexWindows10SDKXAML)
 * Microsoft SDK can be found [here](https://marketplace.visualstudio.com/items?itemName=AdMediator.MicrosoftAdvertisingSDK#overview)
 * Vungle SDK can be found [here](https://dashboard.vungle.com/sdk)
-2. Download [this file](https://claytoninds.com/files/InterstitialAdManager.cs) and add it to the project
+2. Download [this file](https://raw.githubusercontent.com/ClaytonIndustries/WSANative/master/Documents/InterstitialAdManager.cs) and add it to the project
 3. Open the file you just added to the project and you'll see some #defines at the top with the names of ad networks, uncomment the ones you want to use
 4. Open MainPage.xaml.cs and add the following using statement
 ``` C#
@@ -97,7 +97,7 @@ InterstitialAdManager.Initialise();
 * AdDuplex SDK can be found [here](https://marketplace.visualstudio.com/items?itemName=AlanMendelevich.AdDuplexWindows10SDKXAML)
 * Microsoft SDK can be found [here](https://marketplace.visualstudio.com/items?itemName=AdMediator.MicrosoftAdvertisingSDK#overview)
 * Vungle SDK can be found [here](https://dashboard.vungle.com/sdk)
-2. Download [this file](https://claytoninds.com/files/InterstitialAdManager.h) and add it to the same project we just edited the properties of. Make sure it is in the same folder as MainPage.xaml.cpp
+2. Download [this file](https://raw.githubusercontent.com/ClaytonIndustries/WSANative/master/Documents/InterstitialAdManager.h) and add it to the same project we just edited the properties of. Make sure it is in the same folder as MainPage.xaml.cpp
 3. Open the file you just added to the project and you'll see some #defines at the top with the names of ad networks. Replace the 0 with a 1 next to the ones you plan to use
 4. Open MainPage.xaml.cpp and add the following includes
 ``` C#
