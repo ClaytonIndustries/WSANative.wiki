@@ -40,3 +40,7 @@ This wiki covers detailed information about Windows Store Native and how to use 
 23. [Tile](https://github.com/ClaytonIndustries/WSANative/wiki/Tile) &#9814;&#9820;
 24. [Twitter](https://github.com/ClaytonIndustries/WSANative/wiki/Twitter) &#9814;
 25. [WebView](https://github.com/ClaytonIndustries/WSANative/wiki/WebView) &#9814;
+
+## Questions & Issues
+
+If you have any questions or need any help please contact us [here](https://claytoninds.com/contact-us/). If you find any bugs or have any improvement ideas please open an issue
