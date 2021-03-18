@@ -1,5 +1,7 @@
 ## Reference the library
 
+Display native dialogs
+
 ``` C#
 using CI.WSANative.Dialogs;
 ```
@@ -28,7 +30,7 @@ WSANativeDialog.ShowDialogWithOptions("Title", "Message", (WSADialogResult resul
 
 ## Show a dialog with custom buttons
 
-> Max of 3 buttons for desktop and 2 for windows phone - if more than max are added an exception will be thrown
+> Max of 3 buttons for desktop - if more than max are added an exception will be thrown
 
 ``` C#
 WSANativeDialog.ShowDialogWithOptions("Title", "Message", new List() { new WSADialogCommand("Yes"), new WSADialogCommand("No"), new WSADialogCommand("Cancel") }, 0, 2 (WSADialogResult result) => 
