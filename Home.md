@@ -10,7 +10,7 @@ This wiki covers detailed information about Windows Store Native and how to use 
 
 1. [Home](https://github.com/ClaytonIndustries/WSANative/wiki)
 2. [Targeting Multiple Platforms](https://github.com/ClaytonIndustries/WSANative/wiki/Targeting-Multiple-Platforms)
-3. [Gettings Started](https://github.com/ClaytonIndustries/WSANative/wiki/Getting-Started)
+3. [Getting Started](https://github.com/ClaytonIndustries/WSANative/wiki/Getting-Started)
 
 ## Components
 
