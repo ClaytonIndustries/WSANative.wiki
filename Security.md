@@ -1,5 +1,3 @@
-## About
-
 You can use these functions to secure your apps saved data or send data securely across the web. Note that base64 encoded data is not cryptographically secure
 
 ## Reference the library
