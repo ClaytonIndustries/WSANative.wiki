@@ -1,4 +1,4 @@
-Your users can login to your application using facebook after which you can request information about them. Additional setup is required on Facebook - see the setup section at the bottom of the page for more information
+Your users can login to your application using Facebook after which you can request information about them. Additional setup is required on Facebook - see the setup section at the bottom of the page for more information
 
 ## Login flow
 
@@ -14,38 +14,35 @@ using CI.WSANative.Facebook;
 
 ## Initialise
 
-Initialises the facebook api - you should call this when your app starts up
+Initialises the Facebook api - you should call this when your app starts up
 
-> You can find the facebookid on your facebook developer account under the app you created
-
-> WindowsSID must match the SID entered on your facebook developer account for your app. You can find your application SID on dev center under app identity if you app is published. If your app is not yet published you can generate a temporary one by running the following code from your uwp solution "Windows.Security.Authentication.Web.WebAuthenticationBroker.GetCurrentApplicationCallbackUri().ToString();" and removing "ms-app://" from the start
+> You can find the facebookid on your Facebook developer account under the app you created
 
 ``` C#
-WSANativeFacebook.Initialise("facebookId", "windowsSID");
+WSANativeFacebook.Initialise("facebookId");
 ```
 
 ## Login
 
-Shows the facebook login dialog to the user
+Shows the Facebook login dialog to the user and if the login is successful returns data about them
 
-> You can request any permission you want e.g "public_profile, email, user_birthday, user_likes" etc - you should only request what you need
-
-> If the login dialog doesn't show then it is likely that you don't have the internet client capability set or your SIDs don't match
+> All public permissions are requested by default - you can request others but they require approval by Facebook
 
 ``` C#
-WSANativeFacebook.Login(permissions, r => 
+WSANativeFacebook.Login(null, result =>
 {
-    if(r.Success)
+    if (result.Success)
     {
+        WSAFacebookUser user = r.User;
     }
 });
 ```
 
 ## Logout
 
-Logs the user out i.e removes their access token and sets IsLoggedIn to false
+Logs the user out i.e removes their access token and sets `IsLoggedIn` to false
 
-> If you pass true for uninstall then your app will be uninstalled from the users facebook account
+> If you pass true for uninstall then your app will be uninstalled from the users Facebook account
 
 ``` C#
 WSANativeFacebook.Logout(uninstall);
@@ -53,7 +50,7 @@ WSANativeFacebook.Logout(uninstall);
 
 ## Get user details
 
-Requests details about the logged in user based on the permissions you asked for when they logged in
+Requests details about the logged in user based on the permissions you asked for when they logged in. User details are automatically fetched when you call `Login`, but you can call this again to refresh them
 
 ``` C#
 WSANativeFacebook.GetUserDetails(r =>
@@ -65,22 +62,6 @@ WSANativeFacebook.GetUserDetails(r =>
 });
 ```
 
-## Has a user liked a page
-
-Determines whether a logged in user has liked a page
-
-> You can get the page id from this [website](https://findmyfbid.com/) by copying in the pages url
-
-``` C#
-WSANativeFacebook.HasUserLikedPage("PageId", r =>
-{
-    if (r.Success)
-    {
-        bool hasUserLikedPage = r.Data;
-    }
-});
-```
-
 ## Read any other data about a logged in user from the Graph Api
 
 Allows you to manually call any read operation on the graph api - see the api reference [here](https://developers.facebook.com/docs/graph-api/reference/)
@@ -88,11 +69,11 @@ Allows you to manually call any read operation on the graph api - see the api re
 > The response will contain a string property called Data which has the json response from the server
 
 ``` C#
-WSANativeFacebook.GraphApiRead("me/photos", null, r =>
+WSANativeFacebook.GraphApiRead("me", null, r =>
 {
     if (r.Success)
     {
-        var photos = r.Data;
+        string response = r.Data;
     }
 });
 ```
@@ -143,17 +124,11 @@ WSANativeFacebook.ShowSendDialog("link", () =>
 2. Create a new app
 3. From the app dashboard click the plus icon next to products from the left menu
 4.  Add facebook login
-5. Under Client OAuth Settings enable the following (Client OAuth Login, Embedded Browser OAuth Login and Use Strict Mode for Redirect URIs)
-6. Add http://www.facebook.com/connect/login_success.html to Valid OAuth Redirect URIs
-7. Under setting - basic note the App ID, you’ll need this in your code
-8. On the same page, scroll to the bottom and click add platform and then Windows
-9. Note the Windows Store SID (ignore the phone one), if your app is already published to the store you can enter the package SID here which is found under app identity on windows dev center (in the form of “s-x-xx-x-” etc). If your app is not published you need to generate one by building your unity project for Windows Store, adding the following code to MainPage.xaml.cs constructor, running the code and copying what is generated minus the “ms-app://”. Keep a note of the SID as you will need it later. NOTE: If you take the SID from windows dev center it will only work if your windows store solution has been associated with the store. In visual studio go to "Project" --> "Store" --> "Associate App with the Store..."
-``` C#
-string sid = Windows.Security.Authentication.Web.WebAuthenticationBroker.GetCurrentApplicationCallbackUri().ToString();
-```
+5. Under Client OAuth Settings enable the following (Client OAuth Login, Enable Login for Web, Enable Login for Embedded Browser)
+6. Add https://www.facebook.com/connect/login_success.html to Valid OAuth Redirect URIs
+7. Under setting / basic - note the App ID, you’ll need this in your code
+9. Under settings / advanced - enable Native or desktop app
 
 ### App
 
 Add the internet client capability to your apps manifest file
-
-If you are targeting Windows 8.1 or wish to use any of the dialogs then you must add the following code to the end of the MainPage.xaml.cs constructor once you have built for Windows Store - CI.WSANative.Facebook.WSANativeFacebook.ConfigureDialogs(GetSwapChainPanel());
