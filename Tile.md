@@ -1,5 +1,3 @@
-## About
-
 Add and remove secondary tiles from the home screen
 
 ## Reference the library
