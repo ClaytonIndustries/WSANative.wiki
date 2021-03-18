@@ -1,4 +1,4 @@
-Create and show a bing map which you can use to display locations
+Create and show a Bing map which you can use to display locations
 
 ## Reference the library
 
@@ -8,7 +8,7 @@ using CI.WSANative.Mapping;
 
 ## Create a map
 
-> You will need a bing maps key when you are ready to publish, you can register for one [here](https://www.bingmapsportal.com/). For development you can just use an empty string for the map key
+> You will need a Bing maps key when you are ready to publish, you can register for one [here](https://www.bingmapsportal.com/). For development you can just use an empty string
 
 ``` C#
 WSANativeMap.CreateMap(new WSAMapSettings()
