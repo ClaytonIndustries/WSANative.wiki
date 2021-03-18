@@ -162,5 +162,3 @@ WSANativeTwitter.ShowFollowDialog("123456", () =>
 ### App
 
 Add the internet client capability to your apps manifest file
-
-If you wish to use any of the dialogs then you must add the following code to the end of the MainPage.xaml.cs constructor once you have built for Windows Store - CI.WSANative.Twitter.WSANativeTwitter.ConfigureDialogs(GetSwapChainPanel());
