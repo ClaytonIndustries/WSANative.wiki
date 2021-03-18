@@ -10,7 +10,7 @@ using CI.WSANative.Pickers;
 
 Returns an object that wraps the native [StorageFile](https://docs.microsoft.com/en-us/uwp/api/Windows.Storage.StorageFile) representing the chosen file
 
-> You can access the underlying StorageFile by using the result.OriginalFile property but any calls to this must be wrapped in a NETFX_CORE block as it is not editor safe
+> You can access the underlying StorageFile by using the result.OriginalFile property but any calls to this must be wrapped in a ENABLE_WINMD_SUPPORT block as it is not editor safe
 
 > Use result.ReadBytes() and result.ReadText() to read the files content - calls to these functions should be wrapped in a try catch block
 
