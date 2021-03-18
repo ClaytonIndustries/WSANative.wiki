@@ -1,6 +1,6 @@
-## Reference the library
-
 Display native dialogs
+
+## Reference the library
 
 ``` C#
 using CI.WSANative.Dialogs;
