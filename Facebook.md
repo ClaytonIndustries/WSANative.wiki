@@ -1,5 +1,3 @@
-## About
-
 Your users can login to your application using facebook after which you can request information about them. Additional setup is required on Facebook and once you have built the Universal Windows Platform solution from Unity - see the setup section at the bottom of the page
 
 **Dialogs are not supported in IL2CPP**
