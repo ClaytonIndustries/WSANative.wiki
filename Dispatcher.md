@@ -8,7 +8,7 @@ using CI.WSANative.Dispatchers;
 
 ## Initialise
 
-Initialise must be called first - it need only ever be called once and should be called from a unity awake or start function
+Initialise must be called first - it need only ever be called once
 
 ``` C#
 WSANativeDispatcher.Initialise();
