@@ -1,5 +1,3 @@
-## About
-
 Listen for input and get metadata about the event. If Independent Input Source is enabled then these events will not work. Additional setup is required once you have built the Universal Windows Platform solution from Unity - see the setup section at the bottom of the page
 
 ## Reference the library
