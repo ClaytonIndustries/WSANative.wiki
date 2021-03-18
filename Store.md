@@ -1,10 +1,6 @@
-## About
+Allow the user to purchase your app or addons for it
 
-**You must target Windows 10 Anniversary Edition (10.0; Build 14393) or a later release to use these features**
-
-**To enable the new store features you must uncomment the line #define NEW_STORE_ENABLED in WSANative/StoreNew/WSANativeStore.cs**
-
-Calls to store functions should be wrapped in try / catch blocks as they can throw exceptions
+> Calls to store functions should be wrapped in try / catch blocks as they can throw exceptions
 
 ## Testing
 
