@@ -1,5 +1,3 @@
-## About
-
 A collection of helpers for Texture2D 
 
 ## Reference the library
