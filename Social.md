@@ -1,4 +1,4 @@
-Link to your apps store page or allow the user to share data
+Link to your apps store page or allow the user to send emails or share data
 
 ## Reference the library
 
