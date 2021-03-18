@@ -2,7 +2,7 @@ If you are targeting multiple platforms you can wrap calls to these functions in
 
 ``` C#
 #if ENABLE_WINMD_SUPPORT
-	// Windows store implementation here
+	// UWP implementation here
 #else
 	// Another implementation here (e.g. Android / IOS)
 #endif
