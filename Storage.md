@@ -1,8 +1,8 @@
-## About
+Read and write files
 
-You must have requested the correct permissions in the app manifest when accessing certain libraries. Local does not require any special permissions
+> You must have requested the correct permissions in the app manifest when accessing certain libraries. Local does not require any special permissions
 
-Calls to storage functions should be wrapped in try / catch blocks as they can throw exceptions
+> Calls to storage functions should be wrapped in try / catch blocks as they can throw exceptions
 
 ## Reference the library
 
