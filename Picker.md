@@ -1,8 +1,4 @@
-## About
-
 Allow users to select objects using pickers
-
-> If the app is snapped to the side of the screen an exception may be thrown in Windows 8.1 apps when using the FilePicker
 
 ## Reference the library
 
