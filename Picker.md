@@ -29,7 +29,7 @@ WSANativeFilePicker.PickSingleFile("Select", WSAPickerViewMode.Thumbnail, WSAPic
 
 Returns a list of objects that wraps the native [StorageFile](https://docs.microsoft.com/en-us/uwp/api/Windows.Storage.StorageFile) representing the chosen file
 
-> You can access the underlying StorageFile by using the result.OriginalFile property but any calls to this must be wrapped in a NETFX_CORE block as it is not editor safe
+> You can access the underlying StorageFile by using the result.OriginalFile property but any calls to this must be wrapped in a ENABLE_WINMD_SUPPORT block as it is not editor safe
 
 > Use result.ReadBytes() and result.ReadText() to read the files content - calls to these functions should be wrapped in a try catch block
 
@@ -51,7 +51,7 @@ WSANativeFilePicker.PickMultipleFiles("Select", WSAPickerViewMode.Thumbnail, WSA
 
 Returns an object that wraps the native [StorageFile](https://docs.microsoft.com/en-us/uwp/api/Windows.Storage.StorageFile) representing the chosen file
 
-> You can access the underlying StorageFile by using the result.OriginalFile property but any calls to this must be wrapped in a NETFX_CORE block as it is not editor safe
+> You can access the underlying StorageFile by using the result.OriginalFile property but any calls to this must be wrapped in a ENABLE_WINMD_SUPPORT block as it is not editor safe
 
 > Use result.WriteBytes() and result.WriteText() to write the files content - calls to these functions should be wrapped in a try catch block
 
@@ -70,7 +70,9 @@ WSANativeFilePicker.PickSaveFile("Save", ".jpg", "Test Image", WSAPickerLocation
 
 Returns an object that wraps the native [StorageFolder](https://docs.microsoft.com/en-us/uwp/api/windows.storage.storagefolder) representing the chosen folder
 
-> You can access the underlying StorageFolder by using the result.OriginalFolder property but any calls to this must be wrapped in a NETFX_CORE block as it is not editor safe
+> You can access the underlying StorageFolder by using the result.OriginalFolder property but any calls to this must be wrapped in a ENABLE_WINMD_SUPPORT block as it is not editor safe
+
+> The result have various options for accessing files and folders in the selected folder
 
 ``` C#
 WSANativeFolderPicker.PickSingleFolder("Ok", WSAPickerViewMode.List, WSAPickerLocationId.DocumentsLibrary, null, result =>
@@ -85,7 +87,7 @@ WSANativeFolderPicker.PickSingleFolder("Ok", WSAPickerViewMode.List, WSAPickerLo
 
 Returns an object that wraps the native [Contact](https://docs.microsoft.com/en-us/uwp/api/windows.applicationmodel.contacts.contact) representing the chosen contact
 
-> You can access the underlying Contact by using the result.OriginalContact property but any calls to this must be wrapped in a NETFX_CORE block as it is not editor safe
+> You can access the underlying Contact by using the result.OriginalContact property but any calls to this must be wrapped in a ENABLE_WINMD_SUPPORT block as it is not editor safe
 
 ``` C#
 WSANativeContactPicker.PickContact(result =>
@@ -101,7 +103,7 @@ WSANativeContactPicker.PickContact(result =>
 
 Returns a list of objects that wraps the native [Contact](https://docs.microsoft.com/en-us/uwp/api/windows.applicationmodel.contacts.contact) representing the chosen contact
 
-> You can access the underlying Contact by using the result.OriginalContact property but any calls to this must be wrapped in a NETFX_CORE block as it is not editor safe
+> You can access the underlying Contact by using the result.OriginalContact property but any calls to this must be wrapped in a ENABLE_WINMD_SUPPORT block as it is not editor safe
 
 ``` C#
 WSANativeContactPicker.PickContacts(result =>
