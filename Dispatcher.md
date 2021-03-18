@@ -1,5 +1,3 @@
-## About
-
 Execute code on the UI thread 
 
 ## Reference the library
