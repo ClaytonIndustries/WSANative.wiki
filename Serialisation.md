@@ -1,6 +1,4 @@
-## About
-
-These functions are mono compatible and so can be used on any other platform
+Serialise data to xml, these functions are mono compatible and so can be used on any other platform
 
 ## Reference the library
 
