@@ -1,5 +1,3 @@
-## About
-
 Show banner ads from AdDuplex and Vungle (coming soon). Additional setup is required once you have built the Universal Windows Platform solution from Unity - see the setup section at the bottom of the page
 
 ## Reference the library
