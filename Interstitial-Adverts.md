@@ -1,6 +1,6 @@
 ## About
 
-Show interstitial video ads from AdDuplex, Microsoft and or Vungle. Additional setup is required once you have built the Universal Windows Platform solution from Unity - see the setup section at the bottom of the page
+Show interstitial video ads from AdDuplex and Vungle. Additional setup is required once you have built the Universal Windows Platform solution from Unity - see the setup section at the bottom of the page
 
 ## Ad Network Specifics
 
