@@ -48,7 +48,7 @@ WSANativeStorageLibrary.DoesFolderExist(WSAStorageLibrary.Pictures, "MyFolder");
 
 ## Create a file
 
-Creates a new file and returns a handle to it, parent folders will be created automatically if necessary. If the file already existed it will be overwritten
+Creates a new file and returns a handle to it, parent folders will be created automatically if necessary. If the file already exists it will be overwritten
 
 ``` C#
 WSANativeStorageLibrary.CreateFile(WSAStorageLibrary.Pictures, "MyPicture.png");
@@ -56,7 +56,7 @@ WSANativeStorageLibrary.CreateFile(WSAStorageLibrary.Pictures, "MyPicture.png");
 
 ## Create a folder
 
-Creates a new folder, parent folders will be created automatically if necessary. If the folder already existed it will be overwritten
+Creates a new folder, parent folders will be created automatically if necessary. If the folder already exists it will be overwritten
 
 ``` C#
 WSANativeStorageLibrary.CreateFolder(WSAStorageLibrary.Pictures, "MyFolder");
