@@ -1,5 +1,3 @@
-## About
-
 Perform various device related functionality
 
 ## Reference the library
