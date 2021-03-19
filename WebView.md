@@ -1,7 +1,4 @@
-## About
-
-Show a web browser. Additional setup is required once you have built the Universal Windows Platform solution from Unity - see the setup section at the bottom of the page
-
+Show a web browser in your game
 
 ## Reference the library
 
