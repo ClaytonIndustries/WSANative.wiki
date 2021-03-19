@@ -155,7 +155,7 @@ WSANativeTwitter.ShowFollowDialog("123456", () =>
 
 1. Register as a developer [here](https://developer.twitter.com/apps/)
 2. Create a new app (Note the Callback URL field - if you don't know or don't care what goes here enter "https://www.twitter.com/" without quotes
-3. Once you've created the app go the setting tab and ensure that "Allow this application to be used to Sign in with Twitter" is checked and make sure Enable Callback Locking" is NOT checked as it will prevent this library from working
+3. Once you've created the app go the setting tab and ensure that "Allow this application to be used to Sign in with Twitter" is checked
 4. From the keys and access tokens tab note the "Consumer Key" and "Consumer Secret" as you'll need to use them in your app
 5. From the permissions tab set the access level, if you only want to read from twitter choose "Read Only". Under additional permissions check "Request email addresses from users" if you want access to the users email address
 
