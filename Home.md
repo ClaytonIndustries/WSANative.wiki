@@ -33,7 +33,7 @@ This wiki covers detailed information about Windows Store Native and how to use 
 17. [Serialisation](https://github.com/ClaytonIndustries/WSANative/wiki/Serialisation)
 18. [Social](https://github.com/ClaytonIndustries/WSANative/wiki/Social)
 29. [Storage](https://github.com/ClaytonIndustries/WSANative/wiki/Storage)
-20. [Store (New)](https://github.com/ClaytonIndustries/WSANative/wiki/Store-New)
+20. [Store](https://github.com/ClaytonIndustries/WSANative/wiki/Store)
 21. [Tile](https://github.com/ClaytonIndustries/WSANative/wiki/Tile)
 22. [Twitter](https://github.com/ClaytonIndustries/WSANative/wiki/Twitter)
 23. [WebView](https://github.com/ClaytonIndustries/WSANative/wiki/WebView)
