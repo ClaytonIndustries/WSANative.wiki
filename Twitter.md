@@ -14,9 +14,9 @@ using CI.WSANative.Twitter;
 
 ## Initialise
 
-Initialises the twitter api - you should call this when your app starts up
+Initialises the Twitter api - you should call this when your app starts up
 
-> The values can all be found on your twitter developer accoun
+> The values can all be found on your twitter developer account
 
 ``` C#
 WSANativeTwitter.Initialise("consumerKey", "consumerSecret", "oauthCallback");
@@ -24,12 +24,14 @@ WSANativeTwitter.Initialise("consumerKey", "consumerSecret", "oauthCallback");
 
 ## Login
 
-Shows the twitter login dialog to the user
+Shows the Twitter login dialog to the user and if the login is successful returns data about them
+
+> If you specify true for include email then you must enable "Request email addresses from users" on the permissions tab on your developer account
 
 > If the login is successful WSANativeTwitter.IsLoggedIn will be set to true
 
 ``` C#
-WSANativeTwitter.Login(r => 
+WSANativeTwitter.Login(true, r => 
 {
     if(r.Success)
     {
@@ -39,7 +41,7 @@ WSANativeTwitter.Login(r =>
 
 ## Logout
 
-Logs the user out i.e removes their access token and sets WSANativeTwitter.IsLoggedIn to false
+Logs the user out i.e removes their access token and sets `WSANativeTwitter.IsLoggedIn` to false
 
 ``` C#
 WSANativeTwitter.Logout();
@@ -54,7 +56,7 @@ Requests details about the logged in user
 > The response contains the original json message - parse the fields that you need
 
 ``` C#
-WSANativeTwitter.GetUserDetails(false, r =>
+WSANativeTwitter.GetUserDetails(true, r =>
 {
     if(r.Success)
     {
@@ -65,7 +67,7 @@ WSANativeTwitter.GetUserDetails(false, r =>
 
 ## Read any other data about a logged in user
 
-Allows you to call any GET operation on the twitter api - see the api reference [here](https://developer.twitter.com/en/docs/basics/getting-started)
+Allows you to call any GET operation on the Twitter api - see the api reference [here](https://developer.twitter.com/en/docs/basics/getting-started)
 
 > The url should be specified as the base url without a query string as in the example below
 
@@ -157,7 +159,7 @@ WSANativeTwitter.ShowFollowDialog("123456", () =>
 2. Create a new app (Note the Callback URL field - if you don't know or don't care what goes here enter "https://www.twitter.com/" without quotes
 3. Once you've created the app go the setting tab and ensure that "Allow this application to be used to Sign in with Twitter" is checked
 4. From the keys and access tokens tab note the "Consumer Key" and "Consumer Secret" as you'll need to use them in your app
-5. From the permissions tab set the access level, if you only want to read from twitter choose "Read Only". Under additional permissions check "Request email addresses from users" if you want access to the users email address
+5. From the permissions tab set the access level, if you only want to read from Twitter choose "Read Only". Under additional permissions check "Request email addresses from users" if you want access to the users email address
 
 ### App
 
