@@ -26,8 +26,14 @@ WSANativeWebView.Navigate(new Uri("http://www.claytoninds.com"));
 
 ## Events
 
+Listen to these events for info about the webviews lifecycle
+
 ``` C#
 WSANativeWebView.NavigationStarting
+```
+
+``` C#
+WSANativeWebView.NavigationCompleted
 ```
 
 ``` C#
@@ -37,14 +43,3 @@ WSANativeWebView.UnviewableContentIdentified
 ``` C#
 WSANativeWebView.DOMContentLoaded
 ```
-
-## Setup
-
-Perform the following steps in the solution that is created by Unity when you build for the Universal Windows Platform
-
-1. Open the solution
-2. Open MainPage.xaml.cs and add the following code to the end of the constructor 
-``` C#
-CI.WSANative.Web.WSANativeWebView.Configure(GetSwapChainPanel());
-```
-3. Open the apps manifest file and add the internet client capability
