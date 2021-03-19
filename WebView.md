@@ -9,7 +9,16 @@ using CI.WSANative.Web;
 ## Create the web view
 
 ``` C#
-WSANativeWebView.Create(0, 0, 400, 400, new Uri("http://www.claytoninds.com"));
+WSANativeWebView.Create(new WSAWebViewSettings()
+{
+    HorizontalPlacement = WSAHorizontalPlacement.Centre,
+    VerticalPlacement = WSAVerticalPlacement.Centre,
+    Height = 700,
+    Width = 700,
+    Uri = new Uri("https://google.co.uk"),
+    OffsetX = 0,
+    OffsetY = 0
+});
 ```
 
 ## Destroy the web view
@@ -22,6 +31,15 @@ WSANativeWebView.Destroy();
 
 ``` C#
 WSANativeWebView.Navigate(new Uri("http://www.claytoninds.com"));
+```
+
+## Invoke a script
+
+Run custom scripts or ones that are loaded on the current page. More detailed documentation is available [here](https://docs.microsoft.com/en-us/uwp/api/windows.ui.xaml.controls.webview.invokescriptasync?view=winrt-19041)
+
+``` C#
+WSANativeWebView.InvokeScript("scriptName", arguments, result => {
+});
 ```
 
 ## Events
