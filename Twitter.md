@@ -1,10 +1,10 @@
-Your users can login to your application using twitter after which you can request information about them. Additional setup is required on Twitter - see the setup section at the bottom of the page for more information
+Your users can login to your application using Twitter after which you can request information about them. Additional setup is required on Twitter - see the setup section at the bottom of the page for more information
 
 ## Login Flow
 
-Once a user has successfully logged in their access token is automatically saved so you do not need to direct the user to the login screen everytime - check WSANativeTwitter.IsLoggedIn first
+Once a user has successfully logged in their access token is automatically saved so you do not need to direct the user to the login screen everytime - check `WSANativeTwitter.IsLoggedIn` first
 
-If a users access token becomes invalid they will have to be directed back to the login page again, you can tell when an access token is invalid as any calls to twitter apis will fail and the error message will have the Unauthorised property set, WSANativeTwitter.IsLoggedIn will also be set to false
+If a users access token becomes invalid they will have to be directed back to the login page again, you can tell when an access token is invalid as any calls to Twitter apis will fail and the error message will have the Unauthorised property set, `WSANativeTwitter.IsLoggedIn` will also be set to false
 
 ## Reference the library
 
