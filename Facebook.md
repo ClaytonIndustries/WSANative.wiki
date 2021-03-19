@@ -28,6 +28,8 @@ Shows the Facebook login dialog to the user and if the login is successful retur
 
 > All public permissions are requested by default - you can request others but they require approval by Facebook
 
+> If the login is successful WSANativeTwitter.IsLoggedIn will be set to true
+
 ``` C#
 WSANativeFacebook.Login(null, result =>
 {
