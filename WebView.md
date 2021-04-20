@@ -8,7 +8,7 @@ using CI.WSANative.Web;
 
 ## Create the web view
 
-> You must have the internet client capability enabled in the app manifest, otherwise the WevView will not appear
+> You must have the internet client capability enabled in the app manifest, otherwise the WebView will not appear
 
 ``` C#
 WSANativeWebView.Create(new WSAWebViewSettings()
