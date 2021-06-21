@@ -17,9 +17,10 @@ using CI.WSANative.Facebook;
 Initialises the Facebook api - you should call this when your app starts up
 
 > You can find the facebookid on your Facebook developer account under the app you created
+> Redirect uri should be the exact OAuth redirect uri that you entered on the facebook developer portal
 
 ``` C#
-WSANativeFacebook.Initialise("facebookId");
+WSANativeFacebook.Initialise("facebookId", "redirectUri");
 ```
 
 ## Login
