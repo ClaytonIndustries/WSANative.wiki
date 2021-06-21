@@ -129,7 +129,7 @@ WSANativeFacebook.ShowSendDialog("link", () =>
 3. From the app dashboard click the plus icon next to products from the left menu
 4.  Add facebook login
 5. Under Client OAuth Settings enable the following (Client OAuth Login, Enable Login for Web, Enable Login for Embedded Browser)
-6. Add https://www.facebook.com/connect/login_success.html to Valid OAuth Redirect URIs
+6. Add a to url to Valid OAuth Redirect URIs. It should be a domain that belongs to you but the exact route doesn't need to exist. e.g `https://claytoninds.com/login-success` where `/login-success` may or may not be a real page
 7. Under setting / basic - note the App ID, you’ll need this in your code
 9. Under settings / advanced - enable Native or desktop app
 
