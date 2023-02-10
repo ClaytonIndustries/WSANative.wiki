@@ -49,3 +49,19 @@ WSANativeMediaPlayer.Pause();
 ``` C#
 WSANativeMediaPlayer.SetPosition(TimeSpan.FromSeconds(30));
 ```
+
+## Events
+
+Listen to these events for info about the webviews lifecycle
+
+``` C#
+WSANativeMediaPlayer.MediaOpened
+```
+
+``` C#
+WSANativeMediaPlayer.MediaEnded
+```
+
+``` C#
+WSANativeMediaPlayer.MediaFailed
+```
