@@ -17,9 +17,7 @@ WSANativeWebView.Create(new WSAWebViewSettings()
     VerticalPlacement = WSAVerticalPlacement.Centre,
     Height = 700,
     Width = 700,
-    Uri = new Uri("https://google.co.uk"),
-    OffsetX = 0,
-    OffsetY = 0
+    Uri = new Uri("https://google.co.uk")
 });
 ```
 
