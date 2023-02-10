@@ -20,9 +20,7 @@ WSANativeMap.CreateMap(new WSAMapSettings()
     ZoomLevel = 6,
     Height = 700,
     Width = 700,
-    InteractionMode = WSAMapInteractionMode.GestureAndControl,
-    OffsetX = 0,
-    OffsetY = 0
+    InteractionMode = WSAMapInteractionMode.GestureAndControl
 });
 ```
 
