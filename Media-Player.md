@@ -52,7 +52,7 @@ WSANativeMediaPlayer.SetPosition(TimeSpan.FromSeconds(30));
 
 ## Events
 
-Listen to these events for info about the webviews lifecycle
+Listen to these events for info about the media players lifecycle
 
 ``` C#
 WSANativeMediaPlayer.MediaOpened
