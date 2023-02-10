@@ -50,6 +50,12 @@ WSANativeMediaPlayer.Pause();
 WSANativeMediaPlayer.SetPosition(TimeSpan.FromSeconds(30));
 ```
 
+## Get the duration of the media
+
+``` C#
+var duration = WSANativeMediaPlayer.Duration;
+```
+
 ## Events
 
 Listen to these events for info about the media players lifecycle
