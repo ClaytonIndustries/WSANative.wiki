@@ -56,9 +56,7 @@ WSANativeDevice.CreateProgressBar(new WSAProgressControlSettings()
     HorizontalPlacement = WSAHorizontalPlacement.Centre,
     VerticalPlacement = WSAVerticalPlacement.Centre,
     Width = 45,
-    Colour = new Color32(255, 20, 147, 255),
-    OffsetX = 0,
-    OffsetY = 0
+    Colour = new Color32(255, 20, 147, 255)
 });
 ```
 
@@ -79,9 +77,7 @@ WSANativeDevice.CreateProgressRing(new WSAProgressControlSettings()
     VerticalPlacement = WSAVerticalPlacement.Centre,
     Height = 45,
     Width = 45,
-    Colour = new Color32(255, 20, 147, 255),
-    OffsetX = 0,
-    OffsetY = 0
+    Colour = new Color32(255, 20, 147, 255)
 });
 ```
 
