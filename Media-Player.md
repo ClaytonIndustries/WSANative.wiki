@@ -10,7 +10,7 @@ using CI.WSANative.Media;
 
 > You must have the internet client capability enabled in the app manifest if you are playing content from the internet
 
-> Uri supports either a web url for the path to an embedded file starting with ms-appx:///
+> Uri supports either a web url or the path to an embedded file starting with ms-appx:///
 
 ``` C#
 WSANativeMediaPlayer.Create(new WSAMediaPlayerSettings()
