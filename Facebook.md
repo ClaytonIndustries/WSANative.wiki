@@ -33,9 +33,9 @@ Shows the Facebook login dialog to the user and if the login is successful retur
 > If the login is successful WSANativeFacebook.IsLoggedIn will be set to true
 
 ``` C#
-WSANativeFacebook.Login(null, result =>
+WSANativeFacebook.Login(null, r =>
 {
-    if (result.Success)
+    if (r.Success)
     {
         WSAFacebookUser user = r.User;
     }
