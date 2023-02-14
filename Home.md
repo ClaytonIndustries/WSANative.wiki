@@ -8,9 +8,8 @@ This wiki covers detailed information about Windows Store Native and how to use 
 
 > You must set the Universal Windows Platform Build Type to XAML Project
 
-1. [Home](https://github.com/ClaytonIndustries/WSANative/wiki)
-2. [Targeting Multiple Platforms](https://github.com/ClaytonIndustries/WSANative/wiki/Targeting-Multiple-Platforms)
-3. [Getting Started](https://github.com/ClaytonIndustries/WSANative/wiki/Getting-Started)
+- [Targeting Multiple Platforms](https://github.com/ClaytonIndustries/WSANative/wiki/Targeting-Multiple-Platforms)
+- [Getting Started](https://github.com/ClaytonIndustries/WSANative/wiki/Getting-Started)
 
 ## Components
 
