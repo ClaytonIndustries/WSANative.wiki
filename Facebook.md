@@ -2,7 +2,7 @@ Your users can login to your application using Facebook after which you can requ
 
 ## Login flow
 
-Once a user has successfully logged in their access token is automatically saved so you do not need to direct the user to the login screen everytime - check `WSANativeFacebook.IsLoggedIn` first 
+Once a user has successfully logged in their access token is automatically saved so you do not need to direct the user to the login screen everytime - check `WSANativeFacebook.IsLoggedIn` first.
 
 A users access token generally expires after 60 days and at this point they will have to be directed back to the login page again. You can tell when an access token has expired as any calls to facebook apis will fail and the error message will have the AccessTokenExpired property set, you can also check the `WSANativeFacebook.AccessTokenExpiry` property. Calling login for a user who was previously logged in will result in a silent re-authentication if possible
 
