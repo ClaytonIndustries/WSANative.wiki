@@ -103,7 +103,7 @@ Allows the user to send invites / requests to their Facebook friends - this does
 > The closed action is raised when the dialog is closed and includes the ids of the Facebook users who requests were sent to
 
 ``` C#
-WSANativeFacebook.ShowRequestDialog("title", "message", () =>
+WSANativeFacebook.ShowRequestDialog("title", "message", (userIds) =>
 {
 });
 ```
