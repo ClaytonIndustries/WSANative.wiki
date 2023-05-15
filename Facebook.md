@@ -141,4 +141,18 @@ WSANativeFacebook.ShowSendDialog("link", () =>
 
 ### App
 
-Add the internet client capability to your apps manifest file
+Perform the following steps in the generated uwp solution
+
+1. Open the solution and add the Nuget package Microsoft.UI.Xaml
+2. Download [this file](https://raw.githubusercontent.com/ClaytonIndustries/WSANative/master/Documents/FacebookManager.h) and add it to the project which has the same name as your game. Make sure it is in the same folder as MainPage.xaml.cpp
+3. Open MainPage.xaml.cpp and add the following includes near the top
+``` C#
+#define GENERATED_PROJECT 1
+#include "WSAFacebookBridge.h"
+#include "FacebookManager.h"
+```
+4. At the bottom of the MainPage.xaml.cpp constructor add the following line 
+``` C#
+FacebookManager::Initialise(m_DXSwapChainPanel);
+```
+5. Open the apps manifest file and add the internet client capability
