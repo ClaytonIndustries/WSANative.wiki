@@ -86,12 +86,14 @@ WSANativeFacebook.GraphApiRead("me", null, r =>
 
 Allows a user to publish a story to their timeline - this does not require any special permissions nor does it require the user to be currently logged in
 
+> For this dialog to work properly you must add your domain to the App domains field in the Facebook developer portal
+
 > You don't need to specify all of the parameters, null the ones you don't want
 
 > The closed action is raised when the dialog is closed
 
 ``` C#
-WSANativeFacebook.ShowFeedDialog("link", "source", () =>
+WSANativeFacebook.ShowFeedDialog("link", "hastag", () =>
 {
 });
 ```
@@ -99,6 +101,8 @@ WSANativeFacebook.ShowFeedDialog("link", "source", () =>
 ## Show the request dialog
 
 Allows the user to send invites / requests to their Facebook friends - this does not require any special permissions nor does it require the user to be currently logged in
+
+> For this dialog to work properly you must add your domain to the App domains field in the Facebook developer portal
 
 > The closed action is raised when the dialog is closed and includes the ids of the Facebook users who requests were sent to
 
@@ -110,7 +114,9 @@ WSANativeFacebook.ShowRequestDialog("title", "message", (userIds) =>
 
 ##  Show the send dialog
 
-Allows the user to send a private message containing a link to their Facebook friends - this does not require any special permissions nor does it require the user to be currently logged 
+Allows the user to send a private message containing a link to their Facebook friends - this does not require any special permissions nor does it require the user to be currently logged
+
+> For this dialog to work properly you must add your domain to the App domains field in the Facebook developer portal
 
 > The closed action is raised when the dialog is closed
 
