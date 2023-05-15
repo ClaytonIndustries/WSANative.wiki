@@ -1,4 +1,4 @@
-Your users can login to your application using Facebook after which you can request information about them. Additional setup is required on Facebook - see the setup section at the bottom of the page for more information
+Your users can login to your application using Facebook after which you can request information about them. Additional setup is required on Facebook and in the generated solution - see the setup section at the bottom of the page for more information
 
 ## Login flow
 
