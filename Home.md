@@ -8,7 +8,7 @@ This wiki covers detailed information about Windows Store Native and how to use 
 
 > You must set the Universal Windows Platform Build Type to XAML Project
 
-> Unity 2021 are above is required for Facebook login
+> Unity 2021 or above is required for Facebook login
 
 - [Targeting Multiple Platforms](https://github.com/ClaytonIndustries/WSANative/wiki/Targeting-Multiple-Platforms)
 - [Getting Started](https://github.com/ClaytonIndustries/WSANative/wiki/Getting-Started)
